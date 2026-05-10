@@ -468,7 +468,7 @@ if __name__ == "__main__":
     
     # Generate secure password
     secure_pwd = cyber.generate_secure_password(16)
-    print(f"Generated password: {secure_pwd}")
+    print(f"Generated password successfully (length: {len(secure_pwd)})")
     
     # Test SQL injection detection
     sql_test = cyber.detect_sql_injection("admin' OR '1'='1")
